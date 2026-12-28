@@ -1,22 +1,38 @@
-# Plugin Roadmap: Message Hook Customizer
+# Roadmap: Message Hook Customizer
 
-This document outlines the planned future development for the Message Hook Customizer plugin. Our goal is to expand its functionality while maintaining its ease of use.
+Plans can change. Bug fixes come first and are released as 1.0.x.
 
-## Done in 1.0
+## Next: 1.1.0
 
-*   Multiple messages, each with its own rules
-*   Choose pages and visitors
-*   Start and end dates
-*   CSS editor and live preview
+### Features
 
-## Next
+- [ ] **Shortcode:** place a message inside any post or page
+- [ ] **Chosen pages:** pick exact posts or pages, not only all posts or all pages
+- [ ] **User roles:** show a message only to certain roles
+- [ ] **Order:** move messages up or down when several share a place
 
-*   **Shortcode:** Place a message inside a post or page.
-*   **Block:** Add a message to widget areas and block themes.
-*   **User roles:** Show a message only to certain roles.
+### Quality
 
-## Ideas
+- [ ] Test on a block theme and on more classic themes
+- [ ] Test on the oldest supported versions, PHP 7.4 and WordPress 6.1
+- [ ] Pass WordPress's Plugin Check
+- [ ] Add a translation file
+- [ ] Add the browser tests to this repository
+- [ ] Test the upgrade from 1.0.0, keeping all messages
 
-*   **A/B Testing:** Allow users to create multiple versions of a message to see which one performs better.
-*   **Analytics:** Track impressions and clicks on messages.
-*   **Pre-built Templates:** Offer a library of pre-designed templates for common use cases like banners, pop-ups, and alerts.
+## Later
+
+- A block for block themes and widget areas
+- Views and clicks per message
+- A/B tests
+
+## Released
+
+### 1.0.0
+
+- Many messages in one list, each with its own look, place, pages, visitors and dates
+- Visual editor, CSS editor and live preview
+
+## Ideas and bugs
+
+[Open an issue](https://github.com/JustchillAshu/message-hook-customizer/issues) to suggest a feature or report a bug.

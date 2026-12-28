@@ -82,6 +82,10 @@ The list shows every message with its status: Live, Off, Scheduled or Ended. Use
 
 ![Message form with looks, places and a preview](.github/screenshots/edit.png)
 
+## Roadmap
+
+See what is planned for the next release in the [roadmap](docs/ROADMAP.md).
+
 ## Changelog
 
 ### 1.0.0
