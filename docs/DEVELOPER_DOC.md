@@ -27,7 +27,7 @@ All messages are in one option, `mhc_messages`, as an array by id:
 | `dismissible` | bool |
 | `css` | CSS added on pages that show the message |
 
-Until `mhc_messages` exists, the options of version 1.0 (`mhc_hook_name`, `mhc_message_to_display`, `mhc_additional_css`) are read as one message.
+Until `mhc_messages` exists, the options of early builds (`mhc_hook_name`, `mhc_message_to_display`, `mhc_additional_css`) are read as one message.
 
 ## Behavior
 

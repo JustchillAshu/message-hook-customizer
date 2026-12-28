@@ -67,7 +67,7 @@ class MHC_Messages {
         $messages = get_option( self::OPTION, null );
 
         if ( ! is_array( $messages ) ) {
-            $messages = self::from_version_1();
+            $messages = self::from_old_settings();
         }
 
         foreach ( $messages as $id => $message ) {
@@ -78,11 +78,11 @@ class MHC_Messages {
     }
 
     /**
-     * The single message of version 1.0, which had its own options.
+     * The single message saved by early builds, which used separate options.
      *
      * @return array[]
      */
-    private static function from_version_1() {
+    private static function from_old_settings() {
         $text = (string) get_option( 'mhc_message_to_display', '' );
         $css  = (string) get_option( 'mhc_additional_css', '' );
 

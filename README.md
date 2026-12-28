@@ -4,7 +4,7 @@
 **Tags:** custom message, hook, css, customizer  
 **Requires at least:** 6.1  
 **Tested up to:** 7.2  
-**Stable tag:** 2.0.0  
+**Stable tag:** 1.0.0  
 **License:** GPLv2 or later  
 **License URI:** https://www.gnu.org/licenses/gpl-2.0.html  
 
@@ -84,7 +84,8 @@ The list shows every message with its status: Live, Off, Scheduled or Ended. Use
 
 ## Changelog
 
-### 2.0.0
+### 1.0.0
+*   First public release.
 *   Create as many messages as you need, and switch, duplicate or delete them from one list.
 *   Visual editor and a live preview.
 *   Choose a place without knowing hook names, or type any hook.
@@ -92,11 +93,4 @@ The list shows every message with its status: Live, Off, Scheduled or Ended. Use
 *   Show a message to everyone, logged-out visitors or logged-in users, on the whole site or only some pages.
 *   Start and end dates.
 *   Visitors can close a message; it stays closed until you edit it.
-*   Your message from version 1.0 is kept.
-*   Fixed: using `the_content` replaced the content of every post.
-*   Fixed: hooks that run before the page, such as `wp_loaded`, broke pages and the REST API.
-*   Fixed: CSS containing `>` or `<` could be damaged when saved.
 *   Settings are removed when the plugin is deleted.
-
-### 1.0
-*   Initial release.

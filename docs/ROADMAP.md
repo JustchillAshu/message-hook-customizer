@@ -2,7 +2,7 @@
 
 This document outlines the planned future development for the Message Hook Customizer plugin. Our goal is to expand its functionality while maintaining its ease of use.
 
-## Done in 2.0
+## Done in 1.0
 
 *   Multiple messages, each with its own rules
 *   Choose pages and visitors

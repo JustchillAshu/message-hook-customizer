@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Message Hook Customizer
  * Description: Shows custom messages on any WordPress hook, with your own CSS. No code needed.
- * Version: 2.0.0
+ * Version: 1.0.0
  * Requires at least: 6.1
  * Requires PHP: 7.4
  * Author: justchill
@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit; // Exit if accessed directly.
 }
 
-define( 'MHC_VERSION', '2.0.0' );
+define( 'MHC_VERSION', '1.0.0' );
 define( 'MHC_PLUGIN_PATH', plugin_dir_path( __FILE__ ) );
 define( 'MHC_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'MHC_BASENAME', plugin_basename( __FILE__ ) );
