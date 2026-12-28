@@ -1,14 +1,16 @@
 # Message Hook Customizer
 
-**Contributors:** justchill
-**Tags:** custom message, hook, css, customizer
-**Requires at least:** 6.1
-**Tested up to:** 6.4
-**Stable tag:** 2.0.0
-**License:** GPLv2 or later
-**License URI:** https://www.gnu.org/licenses/gpl-2.0.html
+**Contributors:** justchill  
+**Tags:** custom message, hook, css, customizer  
+**Requires at least:** 6.1  
+**Tested up to:** 7.2  
+**Stable tag:** 2.0.0  
+**License:** GPLv2 or later  
+**License URI:** https://www.gnu.org/licenses/gpl-2.0.html  
 
-A simple but powerful plugin that allows you to inject custom messages and CSS into any action hook on your WordPress site.
+Show announcements, offers and notices anywhere on your WordPress site, without editing your theme.
+
+![A sale message at the top of a site and a welcome note below a post](.github/screenshots/site.png)
 
 ## Description
 
@@ -72,7 +74,13 @@ The list shows every message with its status: Live, Off, Scheduled or Ended. Use
 
 ## Screenshots
 
-1.  The settings page in the WordPress admin area.
+**All your messages in one list**
+
+![List of messages with switches and statuses](.github/screenshots/list.png)
+
+**Edit with a live preview**
+
+![Message form with looks, places and a preview](.github/screenshots/edit.png)
 
 ## Changelog
 
