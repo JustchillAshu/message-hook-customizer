@@ -1,1 +1,15 @@
-/* Custom CSS will be added here */
+/* Looks for the message box. "Plain" adds nothing. */
+.mhc-message { position: relative; }
+.mhc-message--info, .mhc-message--success, .mhc-message--warning, .mhc-message--custom { box-sizing: border-box; margin: 1em 0; padding: 14px 18px; border-radius: 8px; line-height: 1.55; }
+.mhc-message--info { background: #e7f1fb; color: #0b3a66; }
+.mhc-message--success { background: #e6f5ea; color: #0c4a20; }
+.mhc-message--warning { background: #fdf3d8; color: #5c3d00; }
+.mhc-message:not(.mhc-message--plain) a { color: inherit; text-decoration: underline; }
+.mhc-message > p { margin: 0 0 .6em; }
+.mhc-message > p:last-of-type { margin-bottom: 0; }
+.mhc-message--closable { padding-right: 48px; }
+.mhc-message .mhc-close { position: absolute; top: 50%; right: 10px; width: 32px; height: 32px; margin: 0; padding: 0; transform: translateY(-50%); border: 0; border-radius: 50%; background: none; box-shadow: none; color: inherit; font: 22px/1 sans-serif; cursor: pointer; }
+.mhc-message .mhc-close:hover, .mhc-message .mhc-close:focus-visible { background: rgba(127, 127, 127, .25); color: inherit; }
+/* Outside the content the box becomes a full-width bar. */
+body > .mhc-message:not(.mhc-message--plain) { margin: 0; border-radius: 0; text-align: center; }
+body > .mhc-message--closable:not(.mhc-message--plain) { padding-left: 48px; }

@@ -1,11 +1,10 @@
 # Message Hook Customizer
 
 **Contributors:** justchill
-**Donate link:** https://example.com/
 **Tags:** custom message, hook, css, customizer
-**Requires at least:** 5.0
+**Requires at least:** 6.1
 **Tested up to:** 6.4
-**Stable tag:** 1.0
+**Stable tag:** 2.0.0
 **License:** GPLv2 or later
 **License URI:** https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -17,10 +16,13 @@ Message Hook Customizer provides an easy-to-use interface for adding custom cont
 
 ### Key Features:
 
-*   **Display Custom Messages:** Add any text or HTML content to your site.
-*   **Flexible Placement:** Choose from any WordPress action hook to control where your message appears.
-*   **Custom Styling:** Apply your own CSS to style the message exactly as you want.
-*   **User-Friendly Interface:** A simple settings page integrated into the WordPress admin area.
+*   Create as many messages as you need, and switch, duplicate or delete them from one list.
+*   Visual editor and a live preview.
+*   Choose a place without knowing hook names, or type any hook.
+*   Ready-made looks, or your own colors.
+*   Show a message to everyone, logged-out visitors or logged-in users, on the whole site or only some pages.
+*   Start and end dates.
+*   Visitors can close a message; it stays closed until you edit it.
 
 ## Installation
 
@@ -30,49 +32,32 @@ Message Hook Customizer provides an easy-to-use interface for adding custom cont
 
 ## How to Use
 
-1.  **Activate the plugin:** In your WordPress admin dashboard, go to **Plugins**, find "Message Hook Customizer," and click **Activate**.
-2.  **Configure the settings:**
-    *   Go to **Settings > Message Hook Customizer**.
-    *   You will find three fields:
-        *   **Hook Name:** Enter the name of the WordPress action hook where you want to display your message. For example, `wp_footer` will display the message in the footer of your site.
-        *   **Message to Display:** Enter the content of your message. You can use HTML for formatting, like adding links, images, or divs with classes.
-        *   **Additional CSS:** Enter any custom CSS to style your message. You can target the elements you added in the message field.
-3.  **Save Changes:** Click the "Save Changes" button.
+1.  Go to **Settings > Message Hook Customizer** and click **Add message**.
+2.  Write the message. The preview on the right shows how it will look.
+3.  Pick a **Look**: plain, info, success, warning or your own colors. Tick **Visitors can close it** if you like.
+4.  Pick a **Place**: top or bottom of the page, before or after the content, or **Another hook** from your theme or a plugin.
+5.  Under **Who and when**, choose the pages, the visitors, and optional start and end dates.
+6.  Click **Save message**.
 
-### Example: Adding a Welcome Banner
+The list shows every message with its status: Live, Off, Scheduled or Ended. Use the switch to turn one on or off.
 
-Let's say you want to add a welcome banner at the top of your posts.
+### Example: a welcome banner on your posts
 
-1.  **Hook Name:** You could use a hook like `the_content` or another hook provided by your theme. Let's use `the_content` for this example.
-2.  **Message to Display:**
-    ```html
-    <div class="welcome-banner">
-      <h3>Welcome to our site!</h3>
-      <p>We're glad you're here. Enjoy your reading!</p>
-    </div>
-    ```
-3.  **Additional CSS:**
+1.  **Message:** `<h3>Welcome to our site!</h3><p>We're glad you're here.</p>`
+2.  **Look:** Info. **Place:** Before the content. **Pages:** Only single posts.
+3.  To change details, add your own CSS:
     ```css
-    .welcome-banner {
-      background-color: #f0f8ff;
-      border-left: 5px solid #2196F3;
-      padding: 20px;
-      margin-bottom: 20px;
-    }
-    .welcome-banner h3 {
+    .mhc-message h3 {
       margin-top: 0;
       color: #2196F3;
     }
     ```
-4.  **Save Changes.** Now, the welcome banner will appear at the beginning of your post content, styled with the CSS you provided.
 
 ## Use Cases
 
 *   **Promotional Banners:** Announce a sale or special offer.
 *   **Alerts and Notifications:** Inform users about important updates or maintenance.
 *   **Call to Actions:** Add a newsletter signup form or a link to your social media.
-*   **Advertisements:** Insert ad code from services like Google AdSense.
-*   **Tracking Scripts:** Add tracking pixels or analytics code to specific pages.
 
 ## Frequently Asked Questions
 
@@ -80,7 +65,7 @@ Let's say you want to add a welcome banner at the top of your posts.
     You can find a list of common WordPress hooks in the [WordPress Developer documentation](https://developer.wordpress.org/hooks/). Many themes and plugins also provide their own custom hooks.
 
 *   **Can I use HTML in the message?**
-    Yes, you can use any HTML in the message field.
+    Yes, any HTML allowed in posts. Scripts are removed, so ad or tracking code won't work here.
 
 *   **Where is the CSS applied?**
     The CSS is added to the `<head>` section of your website, so it can style any element on the page.
@@ -90,6 +75,20 @@ Let's say you want to add a welcome banner at the top of your posts.
 1.  The settings page in the WordPress admin area.
 
 ## Changelog
+
+### 2.0.0
+*   Create as many messages as you need, and switch, duplicate or delete them from one list.
+*   Visual editor and a live preview.
+*   Choose a place without knowing hook names, or type any hook.
+*   Ready-made looks, or your own colors.
+*   Show a message to everyone, logged-out visitors or logged-in users, on the whole site or only some pages.
+*   Start and end dates.
+*   Visitors can close a message; it stays closed until you edit it.
+*   Your message from version 1.0 is kept.
+*   Fixed: using `the_content` replaced the content of every post.
+*   Fixed: hooks that run before the page, such as `wp_loaded`, broke pages and the REST API.
+*   Fixed: CSS containing `>` or `<` could be damaged when saved.
+*   Settings are removed when the plugin is deleted.
 
 ### 1.0
 *   Initial release.

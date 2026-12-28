@@ -1,24 +1,25 @@
 === Message Hook Customizer ===
 Contributors: justchill
-Donate link: https://example.com/
 Tags: custom message, hook, css, customizer
-Requires at least: 5.0
+Requires at least: 6.1
 Tested up to: 6.8
-Stable tag: 1.0
+Stable tag: 2.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Adds a custom message on a user-defined hook and allows adding additional CSS through the backend.
+Shows custom messages on any WordPress hook, with your own CSS. No code needed.
 
 == Description ==
 
-Message Hook Customizer is a simple plugin that allows you to add a custom message to any action hook on your WordPress site. You can also add custom CSS to your site's frontend.
+Show announcements, offers and notices anywhere on your site, without editing your theme.
 
-Features:
-
-*   Add a custom message to any action hook.
-*   Add custom CSS to your site.
-*   Easy to use settings page.
+* Create as many messages as you need, and switch, duplicate or delete them from one list.
+* Visual editor and a live preview.
+* Choose a place without knowing hook names, or type any hook.
+* Ready-made looks, or your own colors.
+* Show a message to everyone, logged-out visitors or logged-in users, on the whole site or only some pages.
+* Start and end dates.
+* Visitors can close a message; it stays closed until you edit it.
 
 == Installation ==
 
@@ -34,13 +35,27 @@ You can find a list of common WordPress hooks in the WordPress Developer documen
 
 = Can I use HTML in the message? =
 
-Yes, you can use HTML in the message field.
+Yes, any HTML allowed in posts. Scripts are removed.
 
 == Screenshots ==
 
 1.  The settings page.
 
 == Changelog ==
+
+= 2.0.0 =
+* Create as many messages as you need, and switch, duplicate or delete them from one list.
+* Visual editor and a live preview.
+* Choose a place without knowing hook names, or type any hook.
+* Ready-made looks, or your own colors.
+* Show a message to everyone, logged-out visitors or logged-in users, on the whole site or only some pages.
+* Start and end dates.
+* Visitors can close a message; it stays closed until you edit it.
+* Your message from version 1.0 is kept.
+* Fixed: using `the_content` replaced the content of every post.
+* Fixed: hooks that run before the page, such as `wp_loaded`, broke pages and the REST API.
+* Fixed: CSS containing `>` or `<` could be damaged when saved.
+* Settings are removed when the plugin is deleted.
 
 = 1.0 =
 * Initial release.
